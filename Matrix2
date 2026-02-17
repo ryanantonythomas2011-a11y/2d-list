@@ -1,0 +1,11 @@
+matrix=[]
+r=int(input("Enter number of rows"))
+c=int(input("Enter number of columns"))
+for i in range(r):
+    temporary=[]
+    for j in range(c):
+        n=int(input("Enter element"))
+        temporary.append(n)
+    matrix.append(temporary)
+print (matrix) 
+

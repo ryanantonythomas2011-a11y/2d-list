@@ -1,0 +1,19 @@
+Matrix=[[24,25,81],[90,5,4]]
+Matrix2=[[9,4,3],[8,7,3]]
+matrix_add=[[0,0,0],[0,0,0]]
+for i in range (len(Matrix)):
+    for j in range(len(Matrix[0])):
+        matrix_add[i][j]=Matrix[i][j]+Matrix2[i][j]
+print (matrix_add)
+
+matrix_diff=[[0,0,0],[0,0,0]]
+for i in range (len(Matrix)):
+    for j in range(len(Matrix[0])):
+        matrix_diff[i][j]=Matrix[i][j]-Matrix2[i][j]
+print(matrix_diff)
+
+matrix_times=[[0,0,0],[0,0,0]]
+for i in range (len(Matrix)):
+    for j in range(len(Matrix[0])):
+        matrix_times[i][j]=Matrix[i][j]*Matrix2[i][j]
+print(matrix_times)
